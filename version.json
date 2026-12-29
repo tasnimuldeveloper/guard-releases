@@ -1,0 +1,10 @@
+{
+  "updateEnabled": true,
+  "latestVersionCode": 16,
+  "latestVersionName": "1.15",
+  "forceUpdateEnabled": false,
+  "minSupportedVersionCode": 16,
+  "downloadUrl": "https://github.com/tasnimuldeveloper/guard-releases/releases/latest",
+  "messageBn": "নতুন ভার্সন এসেছে! ডাউনলোড করে আপডেট করে নিন।",
+  "messageEn": "A new version of Guard is available. Tap Update to download."
+}
